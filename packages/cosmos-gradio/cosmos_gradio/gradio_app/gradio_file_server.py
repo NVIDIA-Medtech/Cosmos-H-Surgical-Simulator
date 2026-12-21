@@ -402,7 +402,7 @@ def file_server_components(upload_dir: str, open: bool = True, access_policy=Non
 def create_gradio_blocks(output_dir: str, access_policy=None) -> gr.Blocks:
     access_policy = access_policy or AccessPolicy.from_environment()
     configure_file_serving()
-    with gr.Blocks(title="File Upload and Viewer", theme=gr.themes.Soft()) as blocks:
+    with gr.Blocks(title="File Upload and Viewer") as blocks:
         file_server_components(output_dir, open=True, access_policy=access_policy)
 
     return blocks

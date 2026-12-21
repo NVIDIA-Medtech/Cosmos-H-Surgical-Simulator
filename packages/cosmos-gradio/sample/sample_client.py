@@ -76,7 +76,7 @@ def _sync_example(url: str, input_video_path: str):
     result = client.predict(request_text, api_name="/generate_video")
     logger.info(f"generate_video_result: {result=}")
 
-    local_video_path = result[0]["video"]
+    local_video_path = result[0]
     logger.info(f"Local video path (downloaded to local machine): {local_video_path=}")
 
 
@@ -108,7 +108,7 @@ def _sync_with_upload_example(url: str, input_video_path: str):
     result = client.predict(request_text, api_name="/generate_video")
     logger.info(f"generate_video_result: {result=}")
 
-    local_video_path = result[0]["video"]
+    local_video_path = result[0]
     logger.info(f"Local video path (downloaded to local machine): {local_video_path=}")
 
 
@@ -132,7 +132,7 @@ def _async_example(url: str, input_video_path: str):
     job = client.submit(request_text, api_name="/generate_video")
     _job_status, result, _error = _async_wait_for_job(job)
 
-    local_video_path = result[0]["video"]
+    local_video_path = result[0]
     logger.info(f"Local video path (downloaded to local machine): {local_video_path=}")
 
 
@@ -166,7 +166,7 @@ def _async_with_upload_example(url: str, input_video_path: str):
     logger.info(f"generate_video_request: {request_text=}")
     generate_job = client.submit(request_text, api_name="/generate_video")
     _job_status, generate_result, _error = _async_wait_for_job(generate_job)
-    local_video_path = generate_result[0]["video"]
+    local_video_path = generate_result[0]
 
     logger.info(f"Local video path (downloaded to local machine): {local_video_path=}")
 

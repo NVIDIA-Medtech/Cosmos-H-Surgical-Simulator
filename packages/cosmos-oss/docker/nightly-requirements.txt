@@ -28,7 +28,7 @@ modelscope>=1.26.0
 moderngl>=5.11.1
 multi-storage-client[boto3,google-cloud-storage,fsspec,observability-otel,msal]==0.38.1
 natsort>=8.4.0
-nltk>=3.9.1
+nltk>=3.10.4
 numpy>=1.26.4
 numpydantic>=1.7.0
 nvidia-ml-py>=12.535.133
@@ -41,7 +41,7 @@ pillow>=11.1.0
 protobuf>=4.25.3
 pyarrow>=21.0.0
 pycocotools>=2.0.10
-pydantic>=2.11.7
+pydantic>=2.14.4,<3
 pynvml>=12.0.0
 pyyaml>=6.0.2
 qwen-vl-utils[decord]>=0.0.11
