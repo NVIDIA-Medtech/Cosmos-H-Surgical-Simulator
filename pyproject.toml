@@ -66,6 +66,7 @@ conflicts = [
   [{extra = "cu128"}, {extra = "cu129"}, {extra = "cu130"}],
 ]
 override-dependencies = ["numpy>=2.0.0"]
+constraint-dependencies = ["gitpython>=3.2.1", "bracex>=3.0"]
 
 [tool.uv.workspace]
 members = ["packages/*"]

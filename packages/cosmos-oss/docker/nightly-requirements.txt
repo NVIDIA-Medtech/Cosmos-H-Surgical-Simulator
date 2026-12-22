@@ -62,5 +62,7 @@ typing-extensions>=4.14.1
 tyro
 tyro>=0.9.32
 video-depth-anything @ git+https://github.com/jeanachoi/Video-Depth-Anything.git
+GitPython>=3.2.1
+bracex>=3.0
 wandb
 webdataset>=0.2.111
