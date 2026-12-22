@@ -69,6 +69,8 @@ override-dependencies = ["numpy>=2.0.0"]
 constraint-dependencies = [
   "gitpython>=3.2.1",
   "bracex>=3.0",
+  # Gradio requires orjson. Avoid the compact serializer regression in 3.12 and 3.13.
+  "orjson>=3.11.9,<3.12",
   "accelerate>=1.15.0",
   "onnx>=1.22.0",
   "fsspec>=2026.6.0",
