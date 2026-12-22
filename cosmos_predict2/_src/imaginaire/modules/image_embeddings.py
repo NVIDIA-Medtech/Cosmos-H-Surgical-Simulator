@@ -29,8 +29,8 @@ from typing import Any, List, Tuple, Union  # noqa: F401
 import numpy as np
 import torch
 import torch.nn.functional as F
+from packaging.version import parse
 from PIL import Image
-from pkg_resources import packaging
 from torch import nn
 from torchvision.transforms import CenterCrop, Compose, Normalize, Resize, ToTensor
 from tqdm import tqdm
@@ -43,7 +43,7 @@ except ImportError:
     BICUBIC = Image.BICUBIC
 
 
-if packaging.version.parse(torch.__version__) < packaging.version.parse("1.7.1"):
+if parse(torch.__version__) < parse("1.7.1"):
     warnings.warn("PyTorch version 1.7.1 or higher is recommended")
 
 __all__ = ["available_models", "load"]
