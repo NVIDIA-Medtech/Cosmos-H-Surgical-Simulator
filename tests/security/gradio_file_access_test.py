@@ -255,7 +255,7 @@ def test_generated_video_and_log_download_use_snapshots(tmp_path):
         client.post("/login", data={"username": policy.username, "password": policy.password})
         response = client.post("/gradio_api/api/generate_video", json={"data": ["{}"]})
         assert response.status_code == 200, response.text
-        video = response.json()["data"][0]["video"]["path"]
+        video = response.json()["data"][0]["path"]
         media.unlink()
         media.symlink_to(log)
         assert client.get(f"/gradio_api/file={media}").status_code == 403

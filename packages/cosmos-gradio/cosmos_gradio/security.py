@@ -91,6 +91,7 @@ def launch_options(policy):
         raise ValueError("Gradio TLS certificate/key file is missing")
     return dict(
         auth=policy.authenticate,
+        theme=gr.themes.Soft(),
         server_name=host,
         server_port=int(os.environ.get("GRADIO_SERVER_PORT", "8080")),
         ssl_certfile=cert,

@@ -34,7 +34,7 @@ def create_gradio_UI(
         media, status = infer_func(value)
         return (snapshot_path(output_dir, media) if media else None), status
 
-    with gr.Blocks(title=header, theme=gr.themes.Soft()) as interface:
+    with gr.Blocks(title=header) as interface:
         gr.Markdown(f"# {header}")
         gr.Markdown(f"instance created {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}: {get_git_info()}")
         gr.Markdown("Upload a media file. Use the resulting server file path as input media in the json request.")
